@@ -1,0 +1,39 @@
+{
+  "users": {},
+  "period_logs": {},
+  "streaks": {},
+  "progress_logs": {
+    "demo-user": [
+      {
+        "user_id": "demo-user",
+        "date": "2026-03-20",
+        "weight": 62.0,
+        "energy_level": 6,
+        "mood": "strong",
+        "workout_minutes": 35,
+        "adherence_score": 7,
+        "notes": ""
+      },
+      {
+        "user_id": "demo-user",
+        "date": "2026-03-20",
+        "weight": 62.0,
+        "energy_level": 5,
+        "mood": "strong",
+        "workout_minutes": 35,
+        "adherence_score": 7,
+        "notes": ""
+      },
+      {
+        "user_id": "demo-user",
+        "date": "2026-03-20",
+        "weight": 62.0,
+        "energy_level": 7,
+        "mood": "strong",
+        "workout_minutes": 35,
+        "adherence_score": 7,
+        "notes": ""
+      }
+    ]
+  }
+}
