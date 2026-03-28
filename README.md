@@ -2,10 +2,7 @@
 
 Aurora AI is a multi-surface fitness app with:
 
-- a FastAPI backend on `http://127.0.0.1:8000`
-- a Next.js web app on `http://127.0.0.1:3000`
-- a Streamlit health studio on `http://127.0.0.1:8501`
-
+.
 ## Run The Full Stack
 
 From `C:\Users\hp\auroraHealth\Aurora_AI`:
